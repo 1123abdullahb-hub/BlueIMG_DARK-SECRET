@@ -1,0 +1,14 @@
+{
+  "name": "blueimj-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "process": "node scripts/process_all.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^2.5.0",
+    "sharp": "^0.33.5"
+  }
+}

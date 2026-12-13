@@ -1,0 +1,230 @@
+{
+  "datasets": [
+    {
+      "id": "UODD",
+      "name": "UODD · Underwater Object Detection",
+      "source": "real",
+      "sourceUrl": "https://github.com/LehiChiang/Underwater-object-detection-dataset",
+      "description": "Underwater Object Detection Dataset: sea cucumbers, sea urchins, scallops and starfish photographed in shallow farm waters.",
+      "problems": [
+        "Strong green/blue color cast",
+        "Low contrast",
+        "Slight noise and blur"
+      ],
+      "techniques": [
+        {
+          "id": "wb_clahe",
+          "name": "Gray-World White Balance + CLAHE + Sharpening",
+          "description": "Corrects the color cast by equalising channel means, boosts local contrast with CLAHE, then sharpens edges.",
+          "why": "The main issue is a color cast (red channel absorbed) plus flat contrast. Gray-World fixes the cast first, then CLAHE restores local contrast without over-brightening."
+        },
+        {
+          "id": "wb",
+          "name": "Gray-World White Balance",
+          "description": "Scales the R, G, B channels so their averages match, removing the dominant blue/green tint.",
+          "why": "Isolates color correction to show how much of the improvement comes from removing the cast alone."
+        },
+        {
+          "id": "clahe",
+          "name": "CLAHE",
+          "description": "Contrast Limited Adaptive Histogram Equalization: equalises small tiles of the image with a clip limit to avoid noise amplification.",
+          "why": "Shows contrast enhancement on its own; it cannot remove the color cast, so it is used for comparison."
+        }
+      ],
+      "images": [
+        {
+          "id": "UODD_1",
+          "name": "000010.jpg",
+          "original": "/images/UODD/original/UODD_1.jpg",
+          "results": {
+            "wb_clahe": {
+              "url": "/images/UODD/wb_clahe/UODD_1.jpg"
+            },
+            "wb": {
+              "url": "/images/UODD/wb/UODD_1.jpg"
+            },
+            "clahe": {
+              "url": "/images/UODD/clahe/UODD_1.jpg"
+            }
+          }
+        },
+        {
+          "id": "UODD_2",
+          "name": "001861.jpg",
+          "original": "/images/UODD/original/UODD_2.jpg",
+          "results": {
+            "wb_clahe": {
+              "url": "/images/UODD/wb_clahe/UODD_2.jpg"
+            },
+            "wb": {
+              "url": "/images/UODD/wb/UODD_2.jpg"
+            },
+            "clahe": {
+              "url": "/images/UODD/clahe/UODD_2.jpg"
+            }
+          }
+        },
+        {
+          "id": "UODD_3",
+          "name": "002151.jpg",
+          "original": "/images/UODD/original/UODD_3.jpg",
+          "results": {
+            "wb_clahe": {
+              "url": "/images/UODD/wb_clahe/UODD_3.jpg"
+            },
+            "wb": {
+              "url": "/images/UODD/wb/UODD_3.jpg"
+            },
+            "clahe": {
+              "url": "/images/UODD/clahe/UODD_3.jpg"
+            }
+          }
+        },
+        {
+          "id": "UODD_4",
+          "name": "002381.jpg",
+          "original": "/images/UODD/original/UODD_4.jpg",
+          "results": {
+            "wb_clahe": {
+              "url": "/images/UODD/wb_clahe/UODD_4.jpg"
+            },
+            "wb": {
+              "url": "/images/UODD/wb/UODD_4.jpg"
+            },
+            "clahe": {
+              "url": "/images/UODD/clahe/UODD_4.jpg"
+            }
+          }
+        },
+        {
+          "id": "UODD_5",
+          "name": "002623.jpg",
+          "original": "/images/UODD/original/UODD_5.jpg",
+          "results": {
+            "wb_clahe": {
+              "url": "/images/UODD/wb_clahe/UODD_5.jpg"
+            },
+            "wb": {
+              "url": "/images/UODD/wb/UODD_5.jpg"
+            },
+            "clahe": {
+              "url": "/images/UODD/clahe/UODD_5.jpg"
+            }
+          }
+        },
+        {
+          "id": "UODD_6",
+          "name": "002900.jpg",
+          "original": "/images/UODD/original/UODD_6.jpg",
+          "results": {
+            "wb_clahe": {
+              "url": "/images/UODD/wb_clahe/UODD_6.jpg"
+            },
+            "wb": {
+              "url": "/images/UODD/wb/UODD_6.jpg"
+            },
+            "clahe": {
+              "url": "/images/UODD/clahe/UODD_6.jpg"
+            }
+          }
+        },
+        {
+          "id": "UODD_7",
+          "name": "003242.jpg",
+          "original": "/images/UODD/original/UODD_7.jpg",
+          "results": {
+            "wb_clahe": {
+              "url": "/images/UODD/wb_clahe/UODD_7.jpg"
+            },
+            "wb": {
+              "url": "/images/UODD/wb/UODD_7.jpg"
+            },
+            "clahe": {
+              "url": "/images/UODD/clahe/UODD_7.jpg"
+            }
+          }
+        },
+        {
+          "id": "UODD_8",
+          "name": "003521.jpg",
+          "original": "/images/UODD/original/UODD_8.jpg",
+          "results": {
+            "wb_clahe": {
+              "url": "/images/UODD/wb_clahe/UODD_8.jpg"
+            },
+            "wb": {
+              "url": "/images/UODD/wb/UODD_8.jpg"
+            },
+            "clahe": {
+              "url": "/images/UODD/clahe/UODD_8.jpg"
+            }
+          }
+        },
+        {
+          "id": "UODD_9",
+          "name": "003759.jpg",
+          "original": "/images/UODD/original/UODD_9.jpg",
+          "results": {
+            "wb_clahe": {
+              "url": "/images/UODD/wb_clahe/UODD_9.jpg"
+            },
+            "wb": {
+              "url": "/images/UODD/wb/UODD_9.jpg"
+            },
+            "clahe": {
+              "url": "/images/UODD/clahe/UODD_9.jpg"
+            }
+          }
+        },
+        {
+          "id": "UODD_10",
+          "name": "004003.jpg",
+          "original": "/images/UODD/original/UODD_10.jpg",
+          "results": {
+            "wb_clahe": {
+              "url": "/images/UODD/wb_clahe/UODD_10.jpg"
+            },
+            "wb": {
+              "url": "/images/UODD/wb/UODD_10.jpg"
+            },
+            "clahe": {
+              "url": "/images/UODD/clahe/UODD_10.jpg"
+            }
+          }
+        },
+        {
+          "id": "UODD_11",
+          "name": "004317.jpg",
+          "original": "/images/UODD/original/UODD_11.jpg",
+          "results": {
+            "wb_clahe": {
+              "url": "/images/UODD/wb_clahe/UODD_11.jpg"
+            },
+            "wb": {
+              "url": "/images/UODD/wb/UODD_11.jpg"
+            },
+            "clahe": {
+              "url": "/images/UODD/clahe/UODD_11.jpg"
+            }
+          }
+        },
+        {
+          "id": "UODD_12",
+          "name": "004558.jpg",
+          "original": "/images/UODD/original/UODD_12.jpg",
+          "results": {
+            "wb_clahe": {
+              "url": "/images/UODD/wb_clahe/UODD_12.jpg"
+            },
+            "wb": {
+              "url": "/images/UODD/wb/UODD_12.jpg"
+            },
+            "clahe": {
+              "url": "/images/UODD/clahe/UODD_12.jpg"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
