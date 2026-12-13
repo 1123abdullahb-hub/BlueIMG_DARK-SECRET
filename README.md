@@ -1,3 +1,4 @@
+
 # 🌊 Underwater App — BlueIMG Dark Secret
 
 A modern underwater-themed web application focused on improving visual presentation, color harmony, interface aesthetics, and overall user experience.
@@ -96,3 +97,5 @@ GitHub: https://github.com/1123abdullahb-hub/BlueIMG_DARK-SECRET
 **Project:** Underwater App  
 **Repository:** BlueIMG_DARK-SECRET  
 **Focus:** UI/UX Enhancement, Color Design & Web Application Development
+=======
+# BlueIMG_DARK-SECRET
